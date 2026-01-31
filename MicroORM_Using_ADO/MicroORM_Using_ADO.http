@@ -1,0 +1,6 @@
+@MicroORM_Using_ADO_HostAddress = http://localhost:5014
+
+GET {{MicroORM_Using_ADO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
